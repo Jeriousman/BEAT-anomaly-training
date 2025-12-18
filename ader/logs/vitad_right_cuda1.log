@@ -1,0 +1,441 @@
+nohup: ignoring input
+Wrote booth/meta.json
+11/25 03:25:32 PM - ==> Logging on master GPU: 0
+11/25 03:25:32 PM - ==> Running Trainer: ViTADTrainer
+11/25 03:25:32 PM - ==> Using GPU: [0] for Training
+11/25 03:25:32 PM - ==> Building model
+11/25 03:25:33 PM - Loading pretrained weights from Hugging Face hub (timm/vit_small_patch16_224.dino)
+11/25 03:25:33 PM - [timm/vit_small_patch16_224.dino] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+11/25 03:25:33 PM - Resized position embedding: (14, 14) to (32, 32).
+torch.Size([1, 1, 384]) torch.Size([1, 1024, 384])
+11/25 03:25:33 PM - 
+------------------------------------ ViTAD ------------------------------------
+| module                            | #parameters or shape   | #flops      |
+|:----------------------------------|:-----------------------|:------------|
+| model                             | 39.176M                | 38.608G     |
+|  net_t                            |  21.984M               |  22.114G    |
+|   net_t.cls_token                 |   (1, 1, 384)          |             |
+|   net_t.pos_embed                 |   (1, 1025, 384)       |             |
+|   net_t.patch_embed.proj          |   0.295M               |   0.302G    |
+|    net_t.patch_embed.proj.weight  |    (384, 3, 16, 16)    |             |
+|    net_t.patch_embed.proj.bias    |    (384,)              |             |
+|   net_t.blocks                    |   21.294M              |   21.812G   |
+|    net_t.blocks.0                 |    1.774M              |    1.818G   |
+|     net_t.blocks.0.norm1          |     0.768K             |     1.968M  |
+|      net_t.blocks.0.norm1.weight  |      (384,)            |             |
+|      net_t.blocks.0.norm1.bias    |      (384,)            |             |
+|     net_t.blocks.0.attn           |     0.591M             |     0.605G  |
+|      net_t.blocks.0.attn.qkv      |      0.444M            |      0.453G |
+|      net_t.blocks.0.attn.proj     |      0.148M            |      0.151G |
+|     net_t.blocks.0.norm2          |     0.768K             |     1.968M  |
+|      net_t.blocks.0.norm2.weight  |      (384,)            |             |
+|      net_t.blocks.0.norm2.bias    |      (384,)            |             |
+|     net_t.blocks.0.mlp            |     1.182M             |     1.209G  |
+|      net_t.blocks.0.mlp.fc1       |      0.591M            |      0.605G |
+|      net_t.blocks.0.mlp.fc2       |      0.59M             |      0.605G |
+|    net_t.blocks.1                 |    1.774M              |    1.818G   |
+|     net_t.blocks.1.norm1          |     0.768K             |     1.968M  |
+|      net_t.blocks.1.norm1.weight  |      (384,)            |             |
+|      net_t.blocks.1.norm1.bias    |      (384,)            |             |
+|     net_t.blocks.1.attn           |     0.591M             |     0.605G  |
+|      net_t.blocks.1.attn.qkv      |      0.444M            |      0.453G |
+|      net_t.blocks.1.attn.proj     |      0.148M            |      0.151G |
+|     net_t.blocks.1.norm2          |     0.768K             |     1.968M  |
+|      net_t.blocks.1.norm2.weight  |      (384,)            |             |
+|      net_t.blocks.1.norm2.bias    |      (384,)            |             |
+|     net_t.blocks.1.mlp            |     1.182M             |     1.209G  |
+|      net_t.blocks.1.mlp.fc1       |      0.591M            |      0.605G |
+|      net_t.blocks.1.mlp.fc2       |      0.59M             |      0.605G |
+|    net_t.blocks.2                 |    1.774M              |    1.818G   |
+|     net_t.blocks.2.norm1          |     0.768K             |     1.968M  |
+|      net_t.blocks.2.norm1.weight  |      (384,)            |             |
+|      net_t.blocks.2.norm1.bias    |      (384,)            |             |
+|     net_t.blocks.2.attn           |     0.591M             |     0.605G  |
+|      net_t.blocks.2.attn.qkv      |      0.444M            |      0.453G |
+|      net_t.blocks.2.attn.proj     |      0.148M            |      0.151G |
+|     net_t.blocks.2.norm2          |     0.768K             |     1.968M  |
+|      net_t.blocks.2.norm2.weight  |      (384,)            |             |
+|      net_t.blocks.2.norm2.bias    |      (384,)            |             |
+|     net_t.blocks.2.mlp            |     1.182M             |     1.209G  |
+|      net_t.blocks.2.mlp.fc1       |      0.591M            |      0.605G |
+|      net_t.blocks.2.mlp.fc2       |      0.59M             |      0.605G |
+|    net_t.blocks.3                 |    1.774M              |    1.818G   |
+|     net_t.blocks.3.norm1          |     0.768K             |     1.968M  |
+|      net_t.blocks.3.norm1.weight  |      (384,)            |             |
+|      net_t.blocks.3.norm1.bias    |      (384,)            |             |
+|     net_t.blocks.3.attn           |     0.591M             |     0.605G  |
+|      net_t.blocks.3.attn.qkv      |      0.444M            |      0.453G |
+|      net_t.blocks.3.attn.proj     |      0.148M            |      0.151G |
+|     net_t.blocks.3.norm2          |     0.768K             |     1.968M  |
+|      net_t.blocks.3.norm2.weight  |      (384,)            |             |
+|      net_t.blocks.3.norm2.bias    |      (384,)            |             |
+|     net_t.blocks.3.mlp            |     1.182M             |     1.209G  |
+|      net_t.blocks.3.mlp.fc1       |      0.591M            |      0.605G |
+|      net_t.blocks.3.mlp.fc2       |      0.59M             |      0.605G |
+|    net_t.blocks.4                 |    1.774M              |    1.818G   |
+|     net_t.blocks.4.norm1          |     0.768K             |     1.968M  |
+|      net_t.blocks.4.norm1.weight  |      (384,)            |             |
+|      net_t.blocks.4.norm1.bias    |      (384,)            |             |
+|     net_t.blocks.4.attn           |     0.591M             |     0.605G  |
+|      net_t.blocks.4.attn.qkv      |      0.444M            |      0.453G |
+|      net_t.blocks.4.attn.proj     |      0.148M            |      0.151G |
+|     net_t.blocks.4.norm2          |     0.768K             |     1.968M  |
+|      net_t.blocks.4.norm2.weight  |      (384,)            |             |
+|      net_t.blocks.4.norm2.bias    |      (384,)            |             |
+|     net_t.blocks.4.mlp            |     1.182M             |     1.209G  |
+|      net_t.blocks.4.mlp.fc1       |      0.591M            |      0.605G |
+|      net_t.blocks.4.mlp.fc2       |      0.59M             |      0.605G |
+|    net_t.blocks.5                 |    1.774M              |    1.818G   |
+|     net_t.blocks.5.norm1          |     0.768K             |     1.968M  |
+|      net_t.blocks.5.norm1.weight  |      (384,)            |             |
+|      net_t.blocks.5.norm1.bias    |      (384,)            |             |
+|     net_t.blocks.5.attn           |     0.591M             |     0.605G  |
+|      net_t.blocks.5.attn.qkv      |      0.444M            |      0.453G |
+|      net_t.blocks.5.attn.proj     |      0.148M            |      0.151G |
+|     net_t.blocks.5.norm2          |     0.768K             |     1.968M  |
+|      net_t.blocks.5.norm2.weight  |      (384,)            |             |
+|      net_t.blocks.5.norm2.bias    |      (384,)            |             |
+|     net_t.blocks.5.mlp            |     1.182M             |     1.209G  |
+|      net_t.blocks.5.mlp.fc1       |      0.591M            |      0.605G |
+|      net_t.blocks.5.mlp.fc2       |      0.59M             |      0.605G |
+|    net_t.blocks.6                 |    1.774M              |    1.818G   |
+|     net_t.blocks.6.norm1          |     0.768K             |     1.968M  |
+|      net_t.blocks.6.norm1.weight  |      (384,)            |             |
+|      net_t.blocks.6.norm1.bias    |      (384,)            |             |
+|     net_t.blocks.6.attn           |     0.591M             |     0.605G  |
+|      net_t.blocks.6.attn.qkv      |      0.444M            |      0.453G |
+|      net_t.blocks.6.attn.proj     |      0.148M            |      0.151G |
+|     net_t.blocks.6.norm2          |     0.768K             |     1.968M  |
+|      net_t.blocks.6.norm2.weight  |      (384,)            |             |
+|      net_t.blocks.6.norm2.bias    |      (384,)            |             |
+|     net_t.blocks.6.mlp            |     1.182M             |     1.209G  |
+|      net_t.blocks.6.mlp.fc1       |      0.591M            |      0.605G |
+|      net_t.blocks.6.mlp.fc2       |      0.59M             |      0.605G |
+|    net_t.blocks.7                 |    1.774M              |    1.818G   |
+|     net_t.blocks.7.norm1          |     0.768K             |     1.968M  |
+|      net_t.blocks.7.norm1.weight  |      (384,)            |             |
+|      net_t.blocks.7.norm1.bias    |      (384,)            |             |
+|     net_t.blocks.7.attn           |     0.591M             |     0.605G  |
+|      net_t.blocks.7.attn.qkv      |      0.444M            |      0.453G |
+|      net_t.blocks.7.attn.proj     |      0.148M            |      0.151G |
+|     net_t.blocks.7.norm2          |     0.768K             |     1.968M  |
+|      net_t.blocks.7.norm2.weight  |      (384,)            |             |
+|      net_t.blocks.7.norm2.bias    |      (384,)            |             |
+|     net_t.blocks.7.mlp            |     1.182M             |     1.209G  |
+|      net_t.blocks.7.mlp.fc1       |      0.591M            |      0.605G |
+|      net_t.blocks.7.mlp.fc2       |      0.59M             |      0.605G |
+|    net_t.blocks.8                 |    1.774M              |    1.818G   |
+|     net_t.blocks.8.norm1          |     0.768K             |     1.968M  |
+|      net_t.blocks.8.norm1.weight  |      (384,)            |             |
+|      net_t.blocks.8.norm1.bias    |      (384,)            |             |
+|     net_t.blocks.8.attn           |     0.591M             |     0.605G  |
+|      net_t.blocks.8.attn.qkv      |      0.444M            |      0.453G |
+|      net_t.blocks.8.attn.proj     |      0.148M            |      0.151G |
+|     net_t.blocks.8.norm2          |     0.768K             |     1.968M  |
+|      net_t.blocks.8.norm2.weight  |      (384,)            |             |
+|      net_t.blocks.8.norm2.bias    |      (384,)            |             |
+|     net_t.blocks.8.mlp            |     1.182M             |     1.209G  |
+|      net_t.blocks.8.mlp.fc1       |      0.591M            |      0.605G |
+|      net_t.blocks.8.mlp.fc2       |      0.59M             |      0.605G |
+|    net_t.blocks.9                 |    1.774M              |    1.818G   |
+|     net_t.blocks.9.norm1          |     0.768K             |     1.968M  |
+|      net_t.blocks.9.norm1.weight  |      (384,)            |             |
+|      net_t.blocks.9.norm1.bias    |      (384,)            |             |
+|     net_t.blocks.9.attn           |     0.591M             |     0.605G  |
+|      net_t.blocks.9.attn.qkv      |      0.444M            |      0.453G |
+|      net_t.blocks.9.attn.proj     |      0.148M            |      0.151G |
+|     net_t.blocks.9.norm2          |     0.768K             |     1.968M  |
+|      net_t.blocks.9.norm2.weight  |      (384,)            |             |
+|      net_t.blocks.9.norm2.bias    |      (384,)            |             |
+|     net_t.blocks.9.mlp            |     1.182M             |     1.209G  |
+|      net_t.blocks.9.mlp.fc1       |      0.591M            |      0.605G |
+|      net_t.blocks.9.mlp.fc2       |      0.59M             |      0.605G |
+|    net_t.blocks.10                |    1.774M              |    1.818G   |
+|     net_t.blocks.10.norm1         |     0.768K             |     1.968M  |
+|      net_t.blocks.10.norm1.weight |      (384,)            |             |
+|      net_t.blocks.10.norm1.bias   |      (384,)            |             |
+|     net_t.blocks.10.attn          |     0.591M             |     0.605G  |
+|      net_t.blocks.10.attn.qkv     |      0.444M            |      0.453G |
+|      net_t.blocks.10.attn.proj    |      0.148M            |      0.151G |
+|     net_t.blocks.10.norm2         |     0.768K             |     1.968M  |
+|      net_t.blocks.10.norm2.weight |      (384,)            |             |
+|      net_t.blocks.10.norm2.bias   |      (384,)            |             |
+|     net_t.blocks.10.mlp           |     1.182M             |     1.209G  |
+|      net_t.blocks.10.mlp.fc1      |      0.591M            |      0.605G |
+|      net_t.blocks.10.mlp.fc2      |      0.59M             |      0.605G |
+|    net_t.blocks.11                |    1.774M              |    1.818G   |
+|     net_t.blocks.11.norm1         |     0.768K             |     1.968M  |
+|      net_t.blocks.11.norm1.weight |      (384,)            |             |
+|      net_t.blocks.11.norm1.bias   |      (384,)            |             |
+|     net_t.blocks.11.attn          |     0.591M             |     0.605G  |
+|      net_t.blocks.11.attn.qkv     |      0.444M            |      0.453G |
+|      net_t.blocks.11.attn.proj    |      0.148M            |      0.151G |
+|     net_t.blocks.11.norm2         |     0.768K             |     1.968M  |
+|      net_t.blocks.11.norm2.weight |      (384,)            |             |
+|      net_t.blocks.11.norm2.bias   |      (384,)            |             |
+|     net_t.blocks.11.mlp           |     1.182M             |     1.209G  |
+|      net_t.blocks.11.mlp.fc1      |      0.591M            |      0.605G |
+|      net_t.blocks.11.mlp.fc2      |      0.59M             |      0.605G |
+|   net_t.norm                      |   0.768K               |             |
+|    net_t.norm.weight              |    (384,)              |             |
+|    net_t.norm.bias                |    (384,)              |             |
+|  net_fusion.fc                    |  0.148M                |  0.151G     |
+|   net_fusion.fc.weight            |   (384, 384)           |             |
+|   net_fusion.fc.bias              |   (384,)               |             |
+|  net_s                            |  17.045M               |  16.343G    |
+|   net_s.cls_token                 |   (1, 1, 384)          |             |
+|   net_s.pos_embed                 |   (1, 1024, 384)       |             |
+|   net_s.patch_embed.proj          |   0.295M               |             |
+|    net_s.patch_embed.proj.weight  |    (384, 3, 16, 16)    |             |
+|    net_s.patch_embed.proj.bias    |    (384,)              |             |
+|   net_s.blocks                    |   15.97M               |   16.343G   |
+|    net_s.blocks.0                 |    1.774M              |    1.816G   |
+|     net_s.blocks.0.norm1          |     0.768K             |     1.966M  |
+|      net_s.blocks.0.norm1.weight  |      (384,)            |             |
+|      net_s.blocks.0.norm1.bias    |      (384,)            |             |
+|     net_s.blocks.0.attn           |     0.591M             |     0.604G  |
+|      net_s.blocks.0.attn.qkv      |      0.444M            |      0.453G |
+|      net_s.blocks.0.attn.proj     |      0.148M            |      0.151G |
+|     net_s.blocks.0.norm2          |     0.768K             |     1.966M  |
+|      net_s.blocks.0.norm2.weight  |      (384,)            |             |
+|      net_s.blocks.0.norm2.bias    |      (384,)            |             |
+|     net_s.blocks.0.mlp            |     1.182M             |     1.208G  |
+|      net_s.blocks.0.mlp.fc1       |      0.591M            |      0.604G |
+|      net_s.blocks.0.mlp.fc2       |      0.59M             |      0.604G |
+|    net_s.blocks.1                 |    1.774M              |    1.816G   |
+|     net_s.blocks.1.norm1          |     0.768K             |     1.966M  |
+|      net_s.blocks.1.norm1.weight  |      (384,)            |             |
+|      net_s.blocks.1.norm1.bias    |      (384,)            |             |
+|     net_s.blocks.1.attn           |     0.591M             |     0.604G  |
+|      net_s.blocks.1.attn.qkv      |      0.444M            |      0.453G |
+|      net_s.blocks.1.attn.proj     |      0.148M            |      0.151G |
+|     net_s.blocks.1.norm2          |     0.768K             |     1.966M  |
+|      net_s.blocks.1.norm2.weight  |      (384,)            |             |
+|      net_s.blocks.1.norm2.bias    |      (384,)            |             |
+|     net_s.blocks.1.mlp            |     1.182M             |     1.208G  |
+|      net_s.blocks.1.mlp.fc1       |      0.591M            |      0.604G |
+|      net_s.blocks.1.mlp.fc2       |      0.59M             |      0.604G |
+|    net_s.blocks.2                 |    1.774M              |    1.816G   |
+|     net_s.blocks.2.norm1          |     0.768K             |     1.966M  |
+|      net_s.blocks.2.norm1.weight  |      (384,)            |             |
+|      net_s.blocks.2.norm1.bias    |      (384,)            |             |
+|     net_s.blocks.2.attn           |     0.591M             |     0.604G  |
+|      net_s.blocks.2.attn.qkv      |      0.444M            |      0.453G |
+|      net_s.blocks.2.attn.proj     |      0.148M            |      0.151G |
+|     net_s.blocks.2.norm2          |     0.768K             |     1.966M  |
+|      net_s.blocks.2.norm2.weight  |      (384,)            |             |
+|      net_s.blocks.2.norm2.bias    |      (384,)            |             |
+|     net_s.blocks.2.mlp            |     1.182M             |     1.208G  |
+|      net_s.blocks.2.mlp.fc1       |      0.591M            |      0.604G |
+|      net_s.blocks.2.mlp.fc2       |      0.59M             |      0.604G |
+|    net_s.blocks.3                 |    1.774M              |    1.816G   |
+|     net_s.blocks.3.norm1          |     0.768K             |     1.966M  |
+|      net_s.blocks.3.norm1.weight  |      (384,)            |             |
+|      net_s.blocks.3.norm1.bias    |      (384,)            |             |
+|     net_s.blocks.3.attn           |     0.591M             |     0.604G  |
+|      net_s.blocks.3.attn.qkv      |      0.444M            |      0.453G |
+|      net_s.blocks.3.attn.proj     |      0.148M            |      0.151G |
+|     net_s.blocks.3.norm2          |     0.768K             |     1.966M  |
+|      net_s.blocks.3.norm2.weight  |      (384,)            |             |
+|      net_s.blocks.3.norm2.bias    |      (384,)            |             |
+|     net_s.blocks.3.mlp            |     1.182M             |     1.208G  |
+|      net_s.blocks.3.mlp.fc1       |      0.591M            |      0.604G |
+|      net_s.blocks.3.mlp.fc2       |      0.59M             |      0.604G |
+|    net_s.blocks.4                 |    1.774M              |    1.816G   |
+|     net_s.blocks.4.norm1          |     0.768K             |     1.966M  |
+|      net_s.blocks.4.norm1.weight  |      (384,)            |             |
+|      net_s.blocks.4.norm1.bias    |      (384,)            |             |
+|     net_s.blocks.4.attn           |     0.591M             |     0.604G  |
+|      net_s.blocks.4.attn.qkv      |      0.444M            |      0.453G |
+|      net_s.blocks.4.attn.proj     |      0.148M            |      0.151G |
+|     net_s.blocks.4.norm2          |     0.768K             |     1.966M  |
+|      net_s.blocks.4.norm2.weight  |      (384,)            |             |
+|      net_s.blocks.4.norm2.bias    |      (384,)            |             |
+|     net_s.blocks.4.mlp            |     1.182M             |     1.208G  |
+|      net_s.blocks.4.mlp.fc1       |      0.591M            |      0.604G |
+|      net_s.blocks.4.mlp.fc2       |      0.59M             |      0.604G |
+|    net_s.blocks.5                 |    1.774M              |    1.816G   |
+|     net_s.blocks.5.norm1          |     0.768K             |     1.966M  |
+|      net_s.blocks.5.norm1.weight  |      (384,)            |             |
+|      net_s.blocks.5.norm1.bias    |      (384,)            |             |
+|     net_s.blocks.5.attn           |     0.591M             |     0.604G  |
+|      net_s.blocks.5.attn.qkv      |      0.444M            |      0.453G |
+|      net_s.blocks.5.attn.proj     |      0.148M            |      0.151G |
+|     net_s.blocks.5.norm2          |     0.768K             |     1.966M  |
+|      net_s.blocks.5.norm2.weight  |      (384,)            |             |
+|      net_s.blocks.5.norm2.bias    |      (384,)            |             |
+|     net_s.blocks.5.mlp            |     1.182M             |     1.208G  |
+|      net_s.blocks.5.mlp.fc1       |      0.591M            |      0.604G |
+|      net_s.blocks.5.mlp.fc2       |      0.59M             |      0.604G |
+|    net_s.blocks.6                 |    1.774M              |    1.816G   |
+|     net_s.blocks.6.norm1          |     0.768K             |     1.966M  |
+|      net_s.blocks.6.norm1.weight  |      (384,)            |             |
+|      net_s.blocks.6.norm1.bias    |      (384,)            |             |
+|     net_s.blocks.6.attn           |     0.591M             |     0.604G  |
+|      net_s.blocks.6.attn.qkv      |      0.444M            |      0.453G |
+|      net_s.blocks.6.attn.proj     |      0.148M            |      0.151G |
+|     net_s.blocks.6.norm2          |     0.768K             |     1.966M  |
+|      net_s.blocks.6.norm2.weight  |      (384,)            |             |
+|      net_s.blocks.6.norm2.bias    |      (384,)            |             |
+|     net_s.blocks.6.mlp            |     1.182M             |     1.208G  |
+|      net_s.blocks.6.mlp.fc1       |      0.591M            |      0.604G |
+|      net_s.blocks.6.mlp.fc2       |      0.59M             |      0.604G |
+|    net_s.blocks.7                 |    1.774M              |    1.816G   |
+|     net_s.blocks.7.norm1          |     0.768K             |     1.966M  |
+|      net_s.blocks.7.norm1.weight  |      (384,)            |             |
+|      net_s.blocks.7.norm1.bias    |      (384,)            |             |
+|     net_s.blocks.7.attn           |     0.591M             |     0.604G  |
+|      net_s.blocks.7.attn.qkv      |      0.444M            |      0.453G |
+|      net_s.blocks.7.attn.proj     |      0.148M            |      0.151G |
+|     net_s.blocks.7.norm2          |     0.768K             |     1.966M  |
+|      net_s.blocks.7.norm2.weight  |      (384,)            |             |
+|      net_s.blocks.7.norm2.bias    |      (384,)            |             |
+|     net_s.blocks.7.mlp            |     1.182M             |     1.208G  |
+|      net_s.blocks.7.mlp.fc1       |      0.591M            |      0.604G |
+|      net_s.blocks.7.mlp.fc2       |      0.59M             |      0.604G |
+|    net_s.blocks.8                 |    1.774M              |    1.816G   |
+|     net_s.blocks.8.norm1          |     0.768K             |     1.966M  |
+|      net_s.blocks.8.norm1.weight  |      (384,)            |             |
+|      net_s.blocks.8.norm1.bias    |      (384,)            |             |
+|     net_s.blocks.8.attn           |     0.591M             |     0.604G  |
+|      net_s.blocks.8.attn.qkv      |      0.444M            |      0.453G |
+|      net_s.blocks.8.attn.proj     |      0.148M            |      0.151G |
+|     net_s.blocks.8.norm2          |     0.768K             |     1.966M  |
+|      net_s.blocks.8.norm2.weight  |      (384,)            |             |
+|      net_s.blocks.8.norm2.bias    |      (384,)            |             |
+|     net_s.blocks.8.mlp            |     1.182M             |     1.208G  |
+|      net_s.blocks.8.mlp.fc1       |      0.591M            |      0.604G |
+|      net_s.blocks.8.mlp.fc2       |      0.59M             |      0.604G |
+|   net_s.norm                      |   0.768K               |             |
+|    net_s.norm.weight              |    (384,)              |             |
+|    net_s.norm.bias                |    (384,)              |             |
+|   net_s.head                      |   0.385M               |             |
+|    net_s.head.weight              |    (1000, 384)         |             |
+|    net_s.head.bias                |    (1000,)             |             |
+-------------------------------------------------------------------------------
+11/25 03:25:33 PM - ==> Creating optimizer
+11/25 03:25:33 PM - ==> Loading dataset: DefaultAD
+11/25 03:25:33 PM - ==> ********** cfg ********** 
+fvcore_is                            : True                                
+fvcore_b                             : 1                                   
+fvcore_c                             : 3                                   
+epoch_full                           : 200                                 
+metrics                              : ['mAUROC_sp_max', 'mAP_sp_max', 'mF1_max_sp_max', 'mAUPRO_px', 'mAUROC_px', 'mAP_px', 'mF1_max_px', 'mF1_px_0.2_0.8_0.1', 'mAcc_px_0.2_0.8_0.1', 'mIoU_px_0.2_0.8_0.1', 'mIoU_max_px']
+use_adeval                           : True                                
+evaluator.kwargs                     : {'metrics': ['mAUROC_sp_max', 'mAP_sp_max', 'mF1_max_sp_max', 'mAUPRO_px', 'mAUROC_px', 'mAP_px', 'mF1_max_px', 'mF1_px_0.2_0.8_0.1', 'mAcc_px_0.2_0.8_0.1', 'mIoU_px_0.2_0.8_0.1', 'mIoU_max_px'], 'pooling_ks': [16, 16], 'max_step_aupro': 100}
+vis                                  : False                               
+vis_dir                              : None                                
+optim.lr                             : 0.0002                              
+optim.kwargs                         : {'name': 'adamw', 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0.0001, 'amsgrad': False}
+trainer.name                         : ViTADTrainer                        
+trainer.checkpoint                   : runs                                
+trainer.logdir_sub                   :                                     
+trainer.resume_dir                   :                                     
+trainer.cuda_deterministic           : False                               
+trainer.epoch_full                   : 200                                 
+trainer.scheduler_kwargs             : {'name': 'step', 'lr_noise': None, 'noise_pct': 0.67, 'noise_std': 1.0, 'noise_seed': 42, 'lr_min': 2e-06, 'warmup_lr': 2.0000000000000002e-07, 'warmup_iters': -1, 'cooldown_iters': 0, 'warmup_epochs': 0, 'cooldown_epochs': 0, 'use_iters': True, 'patience_iters': 0, 'patience_epochs': 0, 'decay_iters': 0, 'decay_epochs': 160, 'cycle_decay': 0.1, 'decay_rate': 0.1}
+trainer.mixup_kwargs                 : {'mixup_alpha': 0.8, 'cutmix_alpha': 1.0, 'cutmix_minmax': None, 'prob': 0.0, 'switch_prob': 0.5, 'mode': 'batch', 'correct_lam': True, 'label_smoothing': 0.1}
+trainer.test_start_epoch             : 200                                 
+trainer.test_per_epoch               : 200                                 
+trainer.find_unused_parameters       : False                               
+trainer.sync_BN                      : apex                                
+trainer.dist_BN                      :                                     
+trainer.scaler                       : none                                
+trainer.data.batch_size              : 16                                  
+trainer.data.batch_size_per_gpu      : 16                                  
+trainer.data.batch_size_test         : 16                                  
+trainer.data.batch_size_per_gpu_test : 16                                  
+trainer.data.num_workers_per_gpu     : 4                                   
+trainer.data.drop_last               : True                                
+trainer.data.pin_memory              : True                                
+trainer.data.persistent_workers      : False                               
+trainer.data.num_workers             : 4                                   
+trainer.iter                         : 0                                   
+trainer.epoch                        : 0                                   
+trainer.iter_full                    : 78200                               
+trainer.metric_recorder              : {'mAUROC_sp_max_right': [], 'mAP_sp_max_right': [], 'mF1_max_sp_max_right': [], 'mAUPRO_px_right': [], 'mAUROC_px_right': [], 'mAP_px_right': [], 'mF1_max_px_right': [], 'mF1_px_0.2_0.8_0.1_right': [], 'mAcc_px_0.2_0.8_0.1_right': [], 'mIoU_px_0.2_0.8_0.1_right': [], 'mIoU_max_px_right': []}
+loss.loss_terms                      : [{'type': 'CosLoss', 'name': 'cos', 'avg': False, 'lam': 1.0}]
+loss.clip_grad                       : 5.0                                 
+loss.create_graph                    : False                               
+loss.retain_graph                    : False                               
+adv                                  : False                               
+logging.log_terms_train              : [{'name': 'batch_t', 'fmt': ':>5.3f', 'add_name': 'avg'}, {'name': 'data_t', 'fmt': ':>5.3f'}, {'name': 'optim_t', 'fmt': ':>5.3f'}, {'name': 'lr', 'fmt': ':>7.6f'}, {'name': 'cos', 'suffixes': [''], 'fmt': ':>5.3f', 'add_name': 'avg'}]
+logging.log_terms_test               : [{'name': 'batch_t', 'fmt': ':>5.3f', 'add_name': 'avg'}, {'name': 'cos', 'suffixes': [''], 'fmt': ':>5.3f', 'add_name': 'avg'}]
+logging.train_reset_log_per          : 50                                  
+logging.train_log_per                : 50                                  
+logging.test_log_per                 : 50                                  
+data.sampler                         : naive                               
+data.loader_type                     : pil                                 
+data.loader_type_target              : pil_L                               
+data.type                            : DefaultAD                           
+data.root                            : data/booth                          
+data.meta                            : meta.json                           
+data.cls_names                       : ['right']                           
+data.train_transforms                : [{'type': 'Resize', 'size': (512, 512), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (512, 512)}, {'type': 'ToTensor'}, {'type': 'Normalize', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'inplace': True}]
+data.test_transforms                 : [{'type': 'Resize', 'size': (512, 512), 'interpolation': <InterpolationMode.BILINEAR: 'bilinear'>}, {'type': 'CenterCrop', 'size': (512, 512)}, {'type': 'ToTensor'}, {'type': 'Normalize', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'inplace': True}]
+data.target_transforms               : [{'type': 'Resize', 'size': (512, 512), 'interpolation': <InterpolationMode.NEAREST: 'nearest'>}, {'type': 'CenterCrop', 'size': (512, 512)}, {'type': 'ToTensor'}]
+data.train_size                      : 391                                 
+data.test_size                       : 1                                   
+data.train_length                    : 6264                                
+data.test_length                     : 2                                   
+model_t.name                         : vit_small_patch16_224_dino          
+model_t.kwargs                       : {'pretrained': True, 'checkpoint_path': '', 'pretrained_strict': False, 'strict': True, 'img_size': 512, 'teachers': [3, 6, 9], 'neck': [12]}
+model_f.name                         : fusion                              
+model_f.kwargs                       : {'pretrained': False, 'checkpoint_path': '', 'strict': False, 'dim': 384, 'mul': 1}
+model_s.name                         : de_vit_small_patch16_224_dino       
+model_s.kwargs                       : {'pretrained': False, 'checkpoint_path': '', 'strict': False, 'img_size': 512, 'students': [3, 6, 9], 'depth': 9}
+model.name                           : vitad                               
+model.kwargs                         : {'pretrained': False, 'checkpoint_path': '', 'strict': True, 'model_t': Namespace(name='vit_small_patch16_224_dino', kwargs={'pretrained': True, 'checkpoint_path': '', 'pretrained_strict': False, 'strict': True, 'img_size': 512, 'teachers': [3, 6, 9], 'neck': [12]}), 'model_f': Namespace(name='fusion', kwargs={'pretrained': False, 'checkpoint_path': '', 'strict': False, 'dim': 384, 'mul': 1}), 'model_s': Namespace(name='de_vit_small_patch16_224_dino', kwargs={'pretrained': False, 'checkpoint_path': '', 'strict': False, 'img_size': 512, 'students': [3, 6, 9], 'depth': 9})}
+seed                                 : 42                                  
+size                                 : 512                                 
+warmup_epochs                        : 0                                   
+test_start_epoch                     : 200                                 
+test_per_epoch                       : 200                                 
+batch_train                          : 16                                  
+batch_test_per                       : 16                                  
+lr                                   : 0.0002                              
+weight_decay                         : 0.0001                              
+cfg_path                             : configs.vitad.vitad_mvtec_right     
+mode                                 : train                               
+sleep                                : -1                                  
+memory                               : -1                                  
+dist_url                             : env://                              
+logger_rank                          : 0                                   
+opts                                 : []                                  
+command                              : python3 -m torch.distributed.launch --nproc_per_node=$nproc_per_node --nnodes=$nnodes --node_rank=$node_rank --master_addr=$master_addr --master_port=$master_port --use_env run.py -c configs.vitad.vitad_mvtec_right -m train --sleep -1 --memory -1 --dist_url env:// --logger_rank 0 
+task_start_time                      : 4939802.783587326                   
+dist                                 : False                               
+world_size                           : 1                                   
+rank                                 : 0                                   
+local_rank                           : 0                                   
+ngpus_per_node                       : 1                                   
+nnodes                               : 1                                   
+master                               : True                                
+logdir                               : runs/ViTADTrainer_configs_vitad_vitad_mvtec_right_20251125-152532
+logger.filters                       : []                                  
+logger.name                          : root                                
+logger.level                         : 20                                  
+logger.parent                        : None                                
+logger.propagate                     : True                                
+logger.disabled                      : False                               
+logdir_train                         : runs/ViTADTrainer_configs_vitad_vitad_mvtec_right_20251125-152532/show_train
+logdir_test                          : runs/ViTADTrainer_configs_vitad_vitad_mvtec_right_20251125-152532/show_test
+11/25 03:25:33 PM - ==> Starting training with 1 nodes x 1 GPUs
+11/25 03:25:42 PM - Train: 0.06% [50/78200]  [0.1/200.0] [batch_t 0.155 (0.164)] [data_t 0.011] [optim_t 0.144] [lr 0.000200] [cos 0.595 (1.087)]
+11/25 03:25:50 PM - Train: 0.13% [100/78200]  [0.3/200.0] [batch_t 0.155 (0.154)] [data_t 0.010] [optim_t 0.144] [lr 0.000200] [cos 0.385 (0.464)]
+11/25 03:25:57 PM - Train: 0.19% [150/78200]  [0.4/200.0] [batch_t 0.155 (0.155)] [data_t 0.010] [optim_t 0.144] [lr 0.000200] [cos 0.275 (0.311)]
+11/25 03:26:05 PM - Train: 0.26% [200/78200]  [0.5/200.0] [batch_t 0.155 (0.155)] [data_t 0.010] [optim_t 0.144] [lr 0.000200] [cos 0.188 (0.234)]
+11/25 03:26:13 PM - Train: 0.32% [250/78200]  [0.6/200.0] [batch_t 0.156 (0.155)] [data_t 0.010] [optim_t 0.146] [lr 0.000200] [cos 0.188 (0.184)]
+11/25 03:26:21 PM - Train: 0.38% [300/78200]  [0.8/200.0] [batch_t 0.156 (0.155)] [data_t 0.010] [optim_t 0.145] [lr 0.000200] [cos 0.180 (0.154)]
+11/25 03:26:28 PM - Train: 0.45% [350/78200]  [0.9/200.0] [batch_t 0.156 (0.156)] [data_t 0.010] [optim_t 0.145] [lr 0.000200] [cos 0.105 (0.127)]
+11/25 03:26:35 PM - ==> Total time: 0:01:02	 Eta: 3:26:37 	Logged in 'runs/ViTADTrainer_configs_vitad_vitad_mvtec_right_20251125-152532'
+11/25 03:26:37 PM - Train: 0.51% [400/78200]  [1.0/200.0] [batch_t 0.156 (0.180)] [data_t 0.010] [optim_t 0.145] [lr 0.000200] [cos 0.096 (0.106)]
+11/25 03:26:45 PM - Train: 0.58% [450/78200]  [1.2/200.0] [batch_t 0.156 (0.156)] [data_t 0.010] [optim_t 0.145] [lr 0.000200] [cos 0.101 (0.099)]
+11/25 03:26:52 PM - Train: 0.64% [500/78200]  [1.3/200.0] [batch_t 0.156 (0.156)] [data_t 0.010] [optim_t 0.145] [lr 0.000200] [cos 0.081 (0.090)]
+11/25 03:27:00 PM - Train: 0.70% [550/78200]  [1.4/200.0] [batch_t 0.156 (0.156)] [data_t 0.011] [optim_t 0.146] [lr 0.000200] [cos 0.066 (0.084)]
+11/25 03:27:08 PM - Train: 0.77% [600/78200]  [1.5/200.0] [batch_t 0.156 (0.156)] [data_t 0.011] [optim_t 0.145] [lr 0.000200] [cos 0.073 (0.079)]
+11/25 03:27:16 PM - Train: 0.83% [650/78200]  [1.7/200.0] [batch_t 0.156 (0.156)] [data_t 0.010] [optim_t 0.146] [lr 0.000200] [cos 0.083 (0.072)]
+11/25 03:27:24 PM - Train: 0.90% [700/78200]  [1.8/200.0] [batch_t 0.156 (0.156)] [data_t 0.010] [optim_t 0.146] [lr 0.000200] [cos 0.068 (0.070)]
+11/25 03:27:31 PM - Train: 0.96% [750/78200]  [1.9/200.0] [batch_t 0.156 (0.156)] [data_t 0.010] [optim_t 0.146] [lr 0.000200] [cos 0.066 (0.066)]
+11/25 03:27:36 PM - ==> Total time: 0:02:03	 Eta: 3:24:31 	Logged in 'runs/ViTADTrainer_configs_vitad_vitad_mvtec_right_20251125-152532'
+11/25 03:27:40 PM - Train: 1.02% [800/78200]  [2.0/200.0] [batch_t 0.156 (0.167)] [data_t 0.010] [optim_t 0.146] [lr 0.000200] [cos 0.051 (0.060)]

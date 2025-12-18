@@ -1,0 +1,7 @@
+anomaly/
+ader/data/booth/
+ader/data/booth_1202_data/
+ader/data/booth_old/
+ader/data/booth_test/
+__pycache__/
+ader/runs/

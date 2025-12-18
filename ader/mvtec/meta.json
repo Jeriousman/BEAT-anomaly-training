@@ -1,0 +1,15 @@
+{
+  "name": "mvtec",
+  "classes": [
+    "mvtec"
+  ],
+  "train": {
+    "mvtec": []
+  },
+  "test": {
+    "mvtec": {
+      "good": [],
+      "anomaly": []
+    }
+  }
+}
